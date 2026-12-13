@@ -180,7 +180,7 @@ If you find this repository useful in your research, please kindly cite our work
 ```bibtex
 @article{10.1371/journal.pone.0362596,
     doi = {10.1371/journal.pone.0362596},
-    author = {Sadman Ali Samir, Mohammed AND Mahmud Abir, Faisal AND Akter Meem, Anisa AND Hossain, Mir Faiyaz AND Momen, Sifat AND Mohammed, Nabeel AND Rahman,        Shafin},
+    author = {Sadman Ali Samir, Mohammed AND Mahmud Abir, Faisal AND Akter Meem, Anisa AND Hossain, Mir Faiyaz AND Momen, Sifat AND Mohammed, Nabeel AND Rahman, Shafin},
     journal = {PLOS ONE},
     publisher = {Public Library of Science},
     title = {Distilling hate: Lightweight transformer models for fine-grained Bengali hate speech detection},
