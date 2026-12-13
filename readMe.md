@@ -1,7 +1,7 @@
-# Distilling Hate  
+# Distilling Hate  [PLOS ONE, 2026]
 ### Lightweight Transformer Models for Fine-Grained Bengali Hate Speech Detection
 
-This repository contains the official implementation of **teacher-guided knowledge distillation** for efficient Bengali hate speech detection, as described in our paper:
+This is the official PyTorch implementation of [Distilling Hate: Lightweight Transformer Models for Fine-Grained Bengali Hate Speech Detection](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0362596)
 
 > **Distilling Hate: Lightweight Transformer Models for Fine-Grained Bengali Hate Speech Detection**
 
@@ -172,6 +172,27 @@ https://github.com/rezacsedu/Bengali-Hate-Speech-Dataset
 
 Dataset repository:
 https://github.com/AridHasan/blp25_task1
+
+## ⭐ Citation
+
+If you find this repository or **AGSA-Net** useful in your research, please kindly cite our work:
+
+```bibtex
+@article{10.1371/journal.pone.0362596,
+    doi = {10.1371/journal.pone.0362596},
+    author = {Sadman Ali Samir, Mohammed AND Mahmud Abir, Faisal AND Akter Meem, Anisa AND Hossain, Mir Faiyaz AND Momen, Sifat AND Mohammed, Nabeel AND Rahman,        Shafin},
+    journal = {PLOS ONE},
+    publisher = {Public Library of Science},
+    title = {Distilling hate: Lightweight transformer models for fine-grained Bengali hate speech detection},
+    year = {2026},
+    month = {12},
+    volume = {21},
+    url = {https://doi.org/10.1371/journal.pone.0362596},
+    pages = {1-26},
+    number = {12},
+
+}
+```
 
 ## ⚖️ Ethical Considerations
 
