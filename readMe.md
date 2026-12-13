@@ -175,7 +175,7 @@ https://github.com/AridHasan/blp25_task1
 
 ## ⭐ Citation
 
-If you find this repository or **AGSA-Net** useful in your research, please kindly cite our work:
+If you find this repository useful in your research, please kindly cite our work:
 
 ```bibtex
 @article{10.1371/journal.pone.0362596,
